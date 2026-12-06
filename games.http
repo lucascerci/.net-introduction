@@ -28,3 +28,6 @@ Content-Type: application/json
 
 ###
 DELETE http://localhost:5033/games/1
+
+###
+GET http://localhost:5033/genres
